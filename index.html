@@ -370,67 +370,199 @@ const PLANS = {
     name:'全身三练', desc:'周二/周四/周六训练，周三/周五/周日打球，适合兼顾打球和恢复',
     schedule:'周二A · 周四B · 周六C',
     adaptation:{ name:'适应期', weeks:'第1-4周', note:'旧1RM的60-70%，优先动作质量，不冲重量', days:[
-      { id:'tue', letter:'A', name:'周二 A', desc:'下肢力量+爆发基础+上肢推', exercises:[
-        { id:'e1', name:'杠铃背蹲/箱蹲', sets:4, reps:'6-8', type:'strength', weight:'80-90kg' },
-        { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
-        { id:'e3', name:'低箱箱跳', sets:3, reps:'5', type:'power', weight:'自重 20-30cm' },
-        { id:'e4', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
-        { id:'e5', name:'杠铃平板卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
-        { id:'e6', name:'缆绳单臂旋转推', sets:3, reps:'10/侧', type:'functional', weight:'10-12kg' },
-        { id:'e7', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
-        { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' }
+      { id:'tue', letter:'A', name:'周二 A', desc:'下肢力量+爆发基础+上肢推', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'杠铃背蹲/箱蹲', sets:4, reps:'6-8', type:'strength', weight:'80-90kg' },
+          { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+          { id:'e3', name:'低箱箱跳', sets:3, reps:'5', type:'power', weight:'自重 20-30cm' },
+          { id:'e4', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
+          { id:'e5', name:'杠铃平板卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+          { id:'e6', name:'缆绳单臂旋转推', sets:3, reps:'10/侧', type:'functional', weight:'10-12kg' },
+          { id:'e7', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+          { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' }
+        ]},
+        { name:'方案2 · 蹲推', desc:'深蹲变体+器械推', exercises:[
+          { id:'e1', name:'高脚杯深蹲', sets:3, reps:'10-12', type:'functional', weight:'20-25kg' },
+          { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+          { id:'e3', name:'跳箱', sets:3, reps:'5', type:'power', weight:'自重 30cm' },
+          { id:'e4', name:'腿举', sets:3, reps:'10-12', type:'hypertrophy', weight:'120-140kg' },
+          { id:'e5', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e6', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只16-18kg' },
+          { id:'e7', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
+          { id:'e8', name:'面拉', sets:3, reps:'12-15', type:'hypertrophy', weight:'15-20kg' }
+        ]},
+        { name:'方案3 · 单腿推', desc:'单腿主导+推类变体', exercises:[
+          { id:'e1', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
+          { id:'e2', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
+          { id:'e3', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手10-12kg' },
+          { id:'e4', name:'杠铃平板卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+          { id:'e5', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
+          { id:'e6', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+          { id:'e7', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' },
+          { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' }
+        ]}
       ]},
-      { id:'thu', letter:'B', name:'周四 B', desc:'上肢拉主导+后链功能+核心', exercises:[
-        { id:'e1', name:'引体向上', sets:4, reps:'5-7', type:'strength', weight:'自重' },
-        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'6-8', type:'strength', weight:'55-60kg' },
-        { id:'e3', name:'杠铃实力推', sets:3, reps:'6-8', type:'strength', weight:'45-50kg' },
-        { id:'e4', name:'农夫行走', sets:3, reps:'40米', type:'functional', weight:'每手22-25kg' },
-        { id:'e5', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
-        { id:'e6', name:'悬垂举腿', sets:3, reps:'8', type:'hypertrophy', weight:'自重' },
-        { id:'e7', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' },
-        { id:'e8', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+      { id:'thu', letter:'B', name:'周四 B', desc:'上肢拉主导+后链功能+核心', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'引体向上', sets:4, reps:'5-7', type:'strength', weight:'自重' },
+          { id:'e2', name:'俯身杠铃划船', sets:4, reps:'6-8', type:'strength', weight:'55-60kg' },
+          { id:'e3', name:'杠铃实力推', sets:3, reps:'6-8', type:'strength', weight:'45-50kg' },
+          { id:'e4', name:'农夫行走', sets:3, reps:'40米', type:'functional', weight:'每手22-25kg' },
+          { id:'e5', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
+          { id:'e6', name:'悬垂举腿', sets:3, reps:'8', type:'hypertrophy', weight:'自重' },
+          { id:'e7', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' },
+          { id:'e8', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+        ]},
+        { name:'方案2 · 拉·后链', desc:'器械拉+后链', exercises:[
+          { id:'e1', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
+          { id:'e2', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
+          { id:'e3', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e4', name:'壶铃摇摆', sets:3, reps:'10', type:'power', weight:'20-24kg' },
+          { id:'e5', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+          { id:'e6', name:'负重平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'5kg' },
+          { id:'e7', name:'面拉', sets:3, reps:'12-15', type:'hypertrophy', weight:'15-20kg' },
+          { id:'e8', name:'悬垂举腿', sets:3, reps:'8', type:'hypertrophy', weight:'自重' }
+        ]},
+        { name:'方案3 · 拉·复合', desc:'自由重量拉+功能', exercises:[
+          { id:'e1', name:'引体向上', sets:4, reps:'5-7', type:'strength', weight:'自重' },
+          { id:'e2', name:'俯身哑铃划船', sets:3, reps:'8-10', type:'strength', weight:'每只16-18kg' },
+          { id:'e3', name:'杠铃实力推', sets:3, reps:'6-8', type:'strength', weight:'45-50kg' },
+          { id:'e4', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
+          { id:'e5', name:'农夫行走', sets:3, reps:'40米', type:'functional', weight:'每手22-25kg' },
+          { id:'e6', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' },
+          { id:'e7', name:'死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'自重' },
+          { id:'e8', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+        ]}
       ]},
-      { id:'sat', letter:'C', name:'周六 C', desc:'单腿稳定+全身功能，轻爆发', exercises:[
-        { id:'e1', name:'高脚杯深蹲', sets:3, reps:'10-12', type:'functional', weight:'20-25kg' },
-        { id:'e2', name:'单腿RDL', sets:3, reps:'7-9/侧', type:'functional', weight:'每手8-10kg' },
-        { id:'e3', name:'跨步跳', sets:3, reps:'5/侧', type:'power', weight:'自重' },
-        { id:'e4', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
-        { id:'e5', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
-        { id:'e6', name:'负重死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'2-3kg' },
-        { id:'e7', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
-        { id:'e8', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' }
+      { id:'sat', letter:'C', name:'周六 C', desc:'单腿稳定+全身功能，轻爆发', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'高脚杯深蹲', sets:3, reps:'10-12', type:'functional', weight:'20-25kg' },
+          { id:'e2', name:'单腿RDL', sets:3, reps:'7-9/侧', type:'functional', weight:'每手8-10kg' },
+          { id:'e3', name:'跨步跳', sets:3, reps:'5/侧', type:'power', weight:'自重' },
+          { id:'e4', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e5', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
+          { id:'e6', name:'负重死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'2-3kg' },
+          { id:'e7', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
+          { id:'e8', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' }
+        ]},
+        { name:'方案2 · 功能·推', desc:'单腿+上肢推变体', exercises:[
+          { id:'e1', name:'高脚杯深蹲', sets:3, reps:'10-12', type:'functional', weight:'20-25kg' },
+          { id:'e2', name:'单腿RDL', sets:3, reps:'7-9/侧', type:'functional', weight:'每手8-10kg' },
+          { id:'e3', name:'跨步跳', sets:3, reps:'5/侧', type:'power', weight:'自重' },
+          { id:'e4', name:'哑铃平板卧推', sets:3, reps:'8-10', type:'strength', weight:'每只16-18kg' },
+          { id:'e5', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
+          { id:'e6', name:'侧平板', sets:3, reps:'30秒/侧', type:'hypertrophy', weight:'自重' },
+          { id:'e7', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
+          { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' }
+        ]},
+        { name:'方案3 · 功能·拉', desc:'前蹲+拉类变体', exercises:[
+          { id:'e1', name:'前蹲', sets:3, reps:'8-10', type:'strength', weight:'50-60kg' },
+          { id:'e2', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'80-90kg' },
+          { id:'e3', name:'跳箱', sets:3, reps:'5', type:'power', weight:'自重' },
+          { id:'e4', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e5', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
+          { id:'e6', name:'平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'自重' },
+          { id:'e7', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+          { id:'e8', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' }
+        ]}
       ]}
     ]},
     advanced:{ name:'进阶期', weeks:'第5周起', note:'力量主项70-80%旧1RM，每6周安排1周减载（重量降30%，组数减半）', days:[
-      { id:'tue', letter:'A', name:'周二 A', desc:'下肢最大力量+爆发主项+上肢推', exercises:[
-        { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
-        { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
-        { id:'e3', name:'跳深接向上跳', sets:4, reps:'4', type:'power', weight:'自重 30-40cm' },
-        { id:'e4', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
-        { id:'e5', name:'杠铃平板卧推', sets:3, reps:'5-6', type:'strength', weight:'70-75kg' },
-        { id:'e6', name:'缆绳单臂旋转推', sets:3, reps:'10/侧', type:'functional', weight:'12-15kg' },
-        { id:'e7', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
-        { id:'e8', name:'上斜哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' }
+      { id:'tue', letter:'A', name:'周二 A', desc:'下肢最大力量+爆发主项+上肢推', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
+          { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+          { id:'e3', name:'跳深接向上跳', sets:4, reps:'4', type:'power', weight:'自重 30-40cm' },
+          { id:'e4', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+          { id:'e5', name:'杠铃平板卧推', sets:3, reps:'5-6', type:'strength', weight:'70-75kg' },
+          { id:'e6', name:'缆绳单臂旋转推', sets:3, reps:'10/侧', type:'functional', weight:'12-15kg' },
+          { id:'e7', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+          { id:'e8', name:'上斜哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' }
+        ]},
+        { name:'方案2 · 蹲·器械推', desc:'深蹲变体+器械', exercises:[
+          { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
+          { id:'e2', name:'腿举', sets:3, reps:'8-10', type:'hypertrophy', weight:'140-160kg' },
+          { id:'e3', name:'跳深接向上跳', sets:4, reps:'4', type:'power', weight:'自重 30-40cm' },
+          { id:'e4', name:'上斜杠铃卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+          { id:'e5', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e6', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+          { id:'e7', name:'面拉', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' },
+          { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'7.5-10kg' }
+        ]},
+        { name:'方案3 · 单腿·推', desc:'单腿主导+硬拉变体', exercises:[
+          { id:'e1', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+          { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+          { id:'e3', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+          { id:'e4', name:'杠铃平板卧推', sets:3, reps:'5-6', type:'strength', weight:'70-75kg' },
+          { id:'e5', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重+负重' },
+          { id:'e6', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+          { id:'e7', name:'绳索三头下压', sets:3, reps:'10-12', type:'hypertrophy', weight:'22-25kg' },
+          { id:'e8', name:'上斜哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' }
+        ]}
       ]},
-      { id:'thu', letter:'B', name:'周四 B', desc:'上肢推拉+后链功率+躯干功能', exercises:[
-        { id:'e1', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重' },
-        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
-        { id:'e3', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
-        { id:'e4', name:'壶铃摇摆', sets:4, reps:'10', type:'power', weight:'24-28kg' },
-        { id:'e5', name:'农夫行走', sets:3, reps:'45米', type:'functional', weight:'每手28-30kg' },
-        { id:'e6', name:'负重平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'5-10kg' },
-        { id:'e7', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' },
-        { id:'e8', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' }
+      { id:'thu', letter:'B', name:'周四 B', desc:'上肢推拉+后链功率+躯干功能', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重' },
+          { id:'e2', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
+          { id:'e3', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e4', name:'壶铃摇摆', sets:4, reps:'10', type:'power', weight:'24-28kg' },
+          { id:'e5', name:'农夫行走', sets:3, reps:'45米', type:'functional', weight:'每手28-30kg' },
+          { id:'e6', name:'负重平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'5-10kg' },
+          { id:'e7', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' },
+          { id:'e8', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' }
+        ]},
+        { name:'方案2 · 拉·后链', desc:'器械拉+后链变体', exercises:[
+          { id:'e1', name:'高位下拉', sets:3, reps:'8-10', type:'functional', weight:'55-60kg' },
+          { id:'e2', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'25-28kg' },
+          { id:'e3', name:'杠铃实力推', sets:3, reps:'5-6', type:'strength', weight:'55-60kg' },
+          { id:'e4', name:'壶铃摇摆', sets:4, reps:'10', type:'power', weight:'24-28kg' },
+          { id:'e5', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'95-100kg' },
+          { id:'e6', name:'负重平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'5-10kg' },
+          { id:'e7', name:'面拉', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' },
+          { id:'e8', name:'悬垂举腿', sets:3, reps:'10-12', type:'hypertrophy', weight:'自重' }
+        ]},
+        { name:'方案3 · 拉·复合', desc:'自由重量拉+硬拉变体', exercises:[
+          { id:'e1', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重+负重' },
+          { id:'e2', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
+          { id:'e3', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只20-24kg' },
+          { id:'e4', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+          { id:'e5', name:'农夫行走', sets:3, reps:'45米', type:'functional', weight:'每手28-30kg' },
+          { id:'e6', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'15-17.5kg' },
+          { id:'e7', name:'死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'3-5kg' },
+          { id:'e8', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' }
+        ]}
       ]},
-      { id:'sat', letter:'C', name:'周六 C', desc:'功率动作+单腿稳定+全身功能', exercises:[
-        { id:'e1', name:'哑铃高翻', sets:4, reps:'4-5', type:'power', weight:'每只16-18kg' },
-        { id:'e2', name:'单腿RDL', sets:3, reps:'8-10/侧', type:'functional', weight:'每手10-12kg' },
-        { id:'e3', name:'连续跨步跳', sets:3, reps:'6/侧', type:'power', weight:'自重' },
-        { id:'e4', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
-        { id:'e5', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
-        { id:'e6', name:'地雷管旋转推举', sets:3, reps:'8/侧', type:'functional', weight:'15-20kg' },
-        { id:'e7', name:'哑铃臀外展', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只8-10kg' },
-        { id:'e8', name:'坐姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'40-50kg' }
+      { id:'sat', letter:'C', name:'周六 C', desc:'功率动作+单腿稳定+全身功能', variants:[
+        { name:'方案1 · 经典', desc:'原版综合', exercises:[
+          { id:'e1', name:'哑铃高翻', sets:4, reps:'4-5', type:'power', weight:'每只16-18kg' },
+          { id:'e2', name:'单腿RDL', sets:3, reps:'8-10/侧', type:'functional', weight:'每手10-12kg' },
+          { id:'e3', name:'连续跨步跳', sets:3, reps:'6/侧', type:'power', weight:'自重' },
+          { id:'e4', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
+          { id:'e5', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
+          { id:'e6', name:'地雷管旋转推举', sets:3, reps:'8/侧', type:'functional', weight:'15-20kg' },
+          { id:'e7', name:'哑铃臀外展', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只8-10kg' },
+          { id:'e8', name:'坐姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'40-50kg' }
+        ]},
+        { name:'方案2 · 功率·推', desc:'功率+推类变体', exercises:[
+          { id:'e1', name:'哑铃高翻', sets:4, reps:'4-5', type:'power', weight:'每只16-18kg' },
+          { id:'e2', name:'单腿RDL', sets:3, reps:'8-10/侧', type:'functional', weight:'每手10-12kg' },
+          { id:'e3', name:'连续跨步跳', sets:3, reps:'6/侧', type:'power', weight:'自重' },
+          { id:'e4', name:'哑铃平板卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+          { id:'e5', name:'高位下拉', sets:3, reps:'8-10', type:'functional', weight:'55-60kg' },
+          { id:'e6', name:'侧平板', sets:3, reps:'40秒/侧', type:'hypertrophy', weight:'自重' },
+          { id:'e7', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+          { id:'e8', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'7.5-10kg' }
+        ]},
+        { name:'方案3 · 功率·拉', desc:'前蹲+拉类变体', exercises:[
+          { id:'e1', name:'前蹲', sets:3, reps:'6-8', type:'strength', weight:'60-70kg' },
+          { id:'e2', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'100-110kg' },
+          { id:'e3', name:'跳箱', sets:4, reps:'5', type:'power', weight:'自重 40cm' },
+          { id:'e4', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只20-24kg' },
+          { id:'e5', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'25-28kg' },
+          { id:'e6', name:'平板支撑', sets:3, reps:'60秒', type:'hypertrophy', weight:'自重' },
+          { id:'e7', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+          { id:'e8', name:'绳索三头下压', sets:3, reps:'10-12', type:'hypertrophy', weight:'22-25kg' }
+        ]}
       ]}
     ]}
   },
@@ -799,9 +931,20 @@ const DIET = {
 const state = {
   currentView:'plan', planSub:'workout', currentPlan:'fullbody3', planPhase:'adaptation',
   trainPlan:'fullbody3', trainPhase:'adaptation', selectedDay:null, dietDay:'training',
-  session:null, activeExerciseIdx:0,
+  session:null, activeExerciseIdx:0, planVariants:{},
   timer:{ remaining:0, total:0, running:false, intervalId:null }
 };
+// ===== 训练日方案（variants）辅助 =====
+function getDayVariants(day){ return day.variants ? day.variants : [{ name:'方案1', exercises:day.exercises }]; }
+function getVariantKey(planKey, phase, dayId){ return planKey+':'+phase+':'+dayId; }
+function getVariantIdx(planKey, phase, dayId){
+  var k=getVariantKey(planKey, phase, dayId);
+  return state.planVariants[k] || 0;
+}
+function getDayExercises(day, planKey, phase){
+  var vs=getDayVariants(day);
+  return vs[getVariantIdx(planKey, phase, day.id)].exercises;
+}
 const STORAGE_KEY = 'workout_records_v2';
 function loadRecords(){ try{ return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]'); }catch(e){ return []; } }
 function saveRecords(r){ localStorage.setItem(STORAGE_KEY, JSON.stringify(r)); }
@@ -837,6 +980,17 @@ function renderPlanSelector(containerId, selectedKey, onSelect){
 }
 
 // ===== 计划页渲染 =====
+function buildExercisesHtml(exercises){
+  return exercises.map(function(ex){
+    var gif=getGif(ex.name);
+    return '<div class="exercise-row">'+
+      '<span class="exercise-type-dot" style="background:var(--'+ex.type+')"></span>'+
+      '<div class="exercise-main"><div class="exercise-name">'+ex.name+'</div>'+
+      '<div class="exercise-meta"><span>'+ex.sets+'组×'+ex.reps+'</span><span class="type-tag '+ex.type+'">'+TYPE_NAMES[ex.type]+'</span><span>间歇'+TYPE_REST[ex.type]+'s</span></div></div>'+
+      '<div class="exercise-weight">'+ex.weight+'</div></div>'+
+      (gif?'<div class="exercise-gif-row"><img class="exercise-gif-img" src="'+gif+'" alt="'+ex.name+'" loading="lazy"></div>':'');
+  }).join('');
+}
 function renderPlan(){
   var plan=PLANS[state.currentPlan];
   document.getElementById('planDesc').textContent=plan.schedule+' · '+plan.desc;
@@ -848,21 +1002,35 @@ function renderPlan(){
     var card=document.createElement('div');
     card.className='day-card';
     var letterClass=day.letter.length>1?'d':day.letter.toLowerCase();
-    var exercisesHtml=day.exercises.map(function(ex){
-      var gif=getGif(ex.name);
-      return '<div class="exercise-row">'+
-        '<span class="exercise-type-dot" style="background:var(--'+ex.type+')"></span>'+
-        '<div class="exercise-main"><div class="exercise-name">'+ex.name+'</div>'+
-        '<div class="exercise-meta"><span>'+ex.sets+'组×'+ex.reps+'</span><span class="type-tag '+ex.type+'">'+TYPE_NAMES[ex.type]+'</span><span>间歇'+TYPE_REST[ex.type]+'s</span></div></div>'+
-        '<div class="exercise-weight">'+ex.weight+'</div></div>'+
-        (gif?'<div class="exercise-gif-row"><img class="exercise-gif-img" src="'+gif+'" alt="'+ex.name+'" loading="lazy"></div>':'');
-    }).join('');
+    var variants=getDayVariants(day);
+    var curIdx=getVariantIdx(state.currentPlan, state.planPhase, day.id);
+    var vKey=getVariantKey(state.currentPlan, state.planPhase, day.id);
+    var chipsHtml='';
+    if(variants.length>1){
+      chipsHtml='<div class="variant-bar" style="display:flex;gap:6px;padding:8px 16px;flex-wrap:wrap;border-top:1px solid var(--border);">'+
+        variants.map(function(v,i){
+          return '<div class="variant-chip" data-v="'+i+'" style="padding:5px 12px;border-radius:16px;font-size:12px;font-weight:600;cursor:pointer;border:1px solid var(--border-light);background:'+(i===curIdx?'var(--accent)':'var(--card)')+';color:'+(i===curIdx?'#121214':'var(--text-secondary)')+';white-space:nowrap;">'+v.name+'</div>';
+        }).join('')+'</div>';
+    }
     card.innerHTML='<div class="day-header">'+
       '<div class="day-badge '+letterClass+'">'+day.letter+'</div>'+
       '<div class="day-info"><div class="day-name">'+day.name+'</div><div class="day-desc">'+day.desc+'</div></div>'+
       '<svg class="day-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>'+
-      '<div class="day-exercises">'+exercisesHtml+'</div>';
+      '<div class="day-exercises">'+chipsHtml+'<div class="variant-exercises">'+buildExercisesHtml(variants[curIdx].exercises)+'</div></div>';
     container.appendChild(card);
+    card.querySelectorAll('.variant-chip').forEach(function(chip){
+      chip.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        var idx=parseInt(chip.dataset.v,10);
+        state.planVariants[vKey]=idx;
+        card.querySelector('.variant-exercises').innerHTML=buildExercisesHtml(variants[idx].exercises);
+        card.querySelectorAll('.variant-chip').forEach(function(c){
+          var on=c.dataset.v===String(idx);
+          c.style.background=on?'var(--accent)':'var(--card)';
+          c.style.color=on?'#121214':'var(--text-secondary)';
+        });
+      });
+    });
   });
   container.querySelectorAll('.day-header').forEach(function(h){
     h.addEventListener('click', function(){ h.parentElement.classList.toggle('expanded'); });
@@ -945,8 +1113,12 @@ function renderTrainDayList(){
   phase.days.forEach(function(day){
     var card=document.createElement('div');
     card.className='train-day-card';
-    card.innerHTML='<div class="top-row"><span class="day-label">'+day.name+'</span><span class="exercise-count">'+day.exercises.length+'个动作</span></div>'+
-      '<div class="day-sub">'+day.desc+'</div>';
+    var variants=getDayVariants(day);
+    var curIdx=getVariantIdx(state.trainPlan, state.trainPhase, day.id);
+    var exs=getDayExercises(day, state.trainPlan, state.trainPhase);
+    var variantLabel=(variants.length>1)?' · '+variants[curIdx].name:'';
+    card.innerHTML='<div class="top-row"><span class="day-label">'+day.name+'</span><span class="exercise-count">'+exs.length+'个动作</span></div>'+
+      '<div class="day-sub">'+day.desc+variantLabel+'</div>';
     card.addEventListener('click', function(){
       document.querySelectorAll('.train-day-card').forEach(function(c){ c.classList.remove('selected'); });
       card.classList.add('selected');
@@ -974,12 +1146,15 @@ document.getElementById('startTrainBtn').addEventListener('click', function(){
   var plan=PLANS[state.trainPlan];
   var phase=plan[state.trainPhase];
   var day=phase.days.find(function(d){ return d.id===state.selectedDay; });
+  var variants=getDayVariants(day);
+  var curIdx=getVariantIdx(state.trainPlan, state.trainPhase, day.id);
+  var variantName=(variants.length>1)?variants[curIdx].name:'';
   state.session={
     id:Date.now(), date:new Date().toISOString(),
     planKey:state.trainPlan, planName:plan.name,
     phase:state.trainPhase, phaseName:phase.name,
-    dayId:day.id, dayName:day.name, startTime:Date.now(),
-    exercises:day.exercises.map(function(ex){
+    dayId:day.id, dayName:day.name, variantName:variantName, startTime:Date.now(),
+    exercises:getDayExercises(day, state.trainPlan, state.trainPhase).map(function(ex){
       return { id:ex.id, name:ex.name, type:ex.type, targetSets:ex.sets, reps:ex.reps, refWeight:ex.weight,
         sets:Array.from({length:ex.sets}, function(){ return {weight:'',reps:'',done:false}; }) };
     })
@@ -1172,7 +1347,7 @@ function renderHistory(){
     rec.exercises.forEach(function(ex){ totalSets+=ex.targetSets; ex.sets.forEach(function(s){ if(s.done)doneSets++; }); });
     var item=document.createElement('div');
     item.className='history-item';
-    item.innerHTML='<div class="h-top"><span class="h-date">'+dateStr+'</span><span class="h-day">'+rec.dayName+'</span></div>'+
+    item.innerHTML='<div class="h-top"><span class="h-date">'+dateStr+'</span><span class="h-day">'+rec.dayName+(rec.variantName?' · '+rec.variantName:'')+'</span></div>'+
       '<div class="h-meta"><span>'+rec.exercises.length+'个动作</span><span>'+doneSets+'/'+totalSets+'组</span><span>'+Math.round((rec.duration||0)/60)+'分钟</span></div>'+
       '<div class="h-phase">'+(rec.planName||'全身三练')+' · '+rec.phaseName+'</div>';
     item.addEventListener('click', function(){ showHistoryDetail(idx); });
@@ -1188,7 +1363,7 @@ function showHistoryDetail(idx){
   var date=new Date(rec.date);
   var dateStr=(date.getMonth()+1)+'月'+date.getDate()+'日';
   var html='<button class="back-btn" id="backFromDetail"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>返回记录</button>';
-  html+='<div class="section-header" style="margin-bottom:12px"><h2>'+rec.dayName+' · '+dateStr+'</h2><span style="font-size:12px;color:var(--text-muted)">'+(rec.planName||'')+' '+rec.phaseName+'</span></div>';
+  html+='<div class="section-header" style="margin-bottom:12px"><h2>'+rec.dayName+(rec.variantName?' · '+rec.variantName:'')+' · '+dateStr+'</h2><span style="font-size:12px;color:var(--text-muted)">'+(rec.planName||'')+' '+rec.phaseName+'</span></div>';
   rec.exercises.forEach(function(ex){
     html+='<div class="history-detail-exercise"><div class="hde-name"><span class="type-tag '+ex.type+'">'+TYPE_NAMES[ex.type]+'</span>'+ex.name+'</div><div class="history-detail-sets">';
     ex.sets.forEach(function(s,sIdx){
