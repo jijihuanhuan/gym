@@ -557,6 +557,208 @@ const PLANS = {
         { id:'e6', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'35-40kg' }
       ]}
     ]}
+  },
+  fullbody2: {
+    name:'全身两练', desc:'周一/周四训练，周三/周五/周日打球，适合时间少或打球密集周',
+    schedule:'周一A · 周四B',
+    adaptation:{ name:'适应期', weeks:'第1-4周', note:'旧1RM的60-70%，优先动作质量，复合动作为主', days:[
+      { id:'mon', letter:'A', name:'周一 A', desc:'下肢力量+上肢推+核心', exercises:[
+        { id:'e1', name:'杠铃背蹲/箱蹲', sets:4, reps:'6-8', type:'strength', weight:'80-90kg' },
+        { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+        { id:'e3', name:'杠铃平板卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+        { id:'e4', name:'引体向上', sets:3, reps:'5-7', type:'strength', weight:'自重' },
+        { id:'e5', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
+        { id:'e6', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' },
+        { id:'e7', name:'悬垂举腿', sets:3, reps:'8', type:'hypertrophy', weight:'自重' }
+      ]},
+      { id:'thu', letter:'B', name:'周四 B', desc:'上肢拉+后链+爆发', exercises:[
+        { id:'e1', name:'俯身杠铃划船', sets:4, reps:'6-8', type:'strength', weight:'55-60kg' },
+        { id:'e2', name:'杠铃实力推', sets:3, reps:'6-8', type:'strength', weight:'45-50kg' },
+        { id:'e3', name:'壶铃摇摆', sets:3, reps:'10', type:'power', weight:'20-24kg' },
+        { id:'e4', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
+        { id:'e5', name:'农夫行走', sets:3, reps:'40米', type:'functional', weight:'每手22-25kg' },
+        { id:'e6', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' },
+        { id:'e7', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+      ]}
+    ]},
+    advanced:{ name:'进阶期', weeks:'第5周起', note:'力量主项70-80%旧1RM，每6周减载1周', days:[
+      { id:'mon', letter:'A', name:'周一 A', desc:'下肢最大力量+上肢推+躯干稳定', exercises:[
+        { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
+        { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+        { id:'e3', name:'杠铃平板卧推', sets:3, reps:'5-6', type:'strength', weight:'70-75kg' },
+        { id:'e4', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重+负重' },
+        { id:'e5', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+        { id:'e6', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'7.5-10kg' },
+        { id:'e7', name:'负重平板支撑', sets:3, reps:'45秒', type:'hypertrophy', weight:'5-10kg' }
+      ]},
+      { id:'thu', letter:'B', name:'周四 B', desc:'上肢拉+后链功率+臂', exercises:[
+        { id:'e1', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
+        { id:'e2', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+        { id:'e3', name:'哑铃高翻', sets:4, reps:'4-5', type:'power', weight:'每只16-18kg' },
+        { id:'e4', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'95-100kg' },
+        { id:'e5', name:'农夫行走', sets:3, reps:'45米', type:'functional', weight:'每手28-30kg' },
+        { id:'e6', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'12.5-15kg' },
+        { id:'e7', name:'坐姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'40-50kg' }
+      ]}
+    ]}
+  },
+  upperlower: {
+    name:'上下肢分化', desc:'周一上肢/周二下肢/周四上肢/周五下肢，一周4练，肌群刺激频率高',
+    schedule:'周一上 · 周二下 · 周四上 · 周五下（与打球冲突可改周六）',
+    adaptation:{ name:'适应期', weeks:'第1-4周', note:'旧1RM的60-70%，上下肢各练两次覆盖全面', days:[
+      { id:'upperA', letter:'上', name:'周一 上肢A', desc:'胸+背+肩+臂', exercises:[
+        { id:'e1', name:'杠铃平板卧推', sets:4, reps:'6-8', type:'strength', weight:'60-65kg' },
+        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'6-8', type:'strength', weight:'55-60kg' },
+        { id:'e3', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+        { id:'e4', name:'引体向上', sets:3, reps:'5-7', type:'strength', weight:'自重' },
+        { id:'e5', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' },
+        { id:'e6', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' },
+        { id:'e7', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' }
+      ]},
+      { id:'lowerA', letter:'下', name:'周二 下肢A', desc:'股四+腘绳+臀+小腿', exercises:[
+        { id:'e1', name:'杠铃背蹲/箱蹲', sets:4, reps:'6-8', type:'strength', weight:'80-90kg' },
+        { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+        { id:'e3', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
+        { id:'e4', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+        { id:'e5', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
+        { id:'e6', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+      ]},
+      { id:'upperB', letter:'上', name:'周四 上肢B', desc:'推拉变体+肩后束+臂', exercises:[
+        { id:'e1', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+        { id:'e2', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
+        { id:'e3', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
+        { id:'e4', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
+        { id:'e5', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' },
+        { id:'e6', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'12.5-15kg' }
+      ]},
+      { id:'lowerB', letter:'下', name:'周五 下肢B', desc:'后链+单腿+核心', exercises:[
+        { id:'e1', name:'高脚杯深蹲', sets:3, reps:'10-12', type:'functional', weight:'20-25kg' },
+        { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+        { id:'e3', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+        { id:'e4', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'85-95kg' },
+        { id:'e5', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+        { id:'e6', name:'哑铃提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'每手12-15kg' }
+      ]}
+    ]},
+    advanced:{ name:'进阶期', weeks:'第5周起', note:'力量主项70-80%旧1RM，每6周减载1周', days:[
+      { id:'upperA', letter:'上', name:'周一 上肢A', desc:'胸+背+肩+臂', exercises:[
+        { id:'e1', name:'杠铃平板卧推', sets:4, reps:'5-6', type:'strength', weight:'70-75kg' },
+        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
+        { id:'e3', name:'杠铃实力推', sets:3, reps:'5-6', type:'strength', weight:'55-60kg' },
+        { id:'e4', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重+负重' },
+        { id:'e5', name:'绳索三头下压', sets:3, reps:'10-12', type:'hypertrophy', weight:'22-25kg' },
+        { id:'e6', name:'哑铃弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'12.5-15kg' },
+        { id:'e7', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'7.5-10kg' }
+      ]},
+      { id:'lowerA', letter:'下', name:'周二 下肢A', desc:'股四+腘绳+臀+小腿', exercises:[
+        { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
+        { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+        { id:'e3', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+        { id:'e4', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+        { id:'e5', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+        { id:'e6', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'35-40kg' }
+      ]},
+      { id:'upperB', letter:'上', name:'周四 上肢B', desc:'推拉变体+肩后束+臂', exercises:[
+        { id:'e1', name:'上斜杠铃卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+        { id:'e2', name:'高位下拉', sets:3, reps:'8-10', type:'functional', weight:'55-60kg' },
+        { id:'e3', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重+负重' },
+        { id:'e4', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'25-28kg' },
+        { id:'e5', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' },
+        { id:'e6', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'15-17.5kg' }
+      ]},
+      { id:'lowerB', letter:'下', name:'周五 下肢B', desc:'后链+单腿+爆发', exercises:[
+        { id:'e1', name:'高脚杯深蹲', sets:4, reps:'8-10', type:'functional', weight:'25-30kg' },
+        { id:'e2', name:'罗马尼亚硬拉', sets:4, reps:'6-8', type:'strength', weight:'80-85kg' },
+        { id:'e3', name:'跳箱', sets:4, reps:'5', type:'power', weight:'自重 40cm' },
+        { id:'e4', name:'反向弓步', sets:3, reps:'8-10/侧', type:'functional', weight:'每手18-20kg' },
+        { id:'e5', name:'杠铃臀推', sets:3, reps:'10-12', type:'functional', weight:'100-110kg' },
+        { id:'e6', name:'坐姿腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' }
+      ]}
+    ]}
+  },
+  fiveway: {
+    name:'五分化', desc:'周一胸三头/周二背二头/周四腿/周五肩核心/周六臂腹，一周5练，适合训练时间充裕',
+    schedule:'周一胸 · 周二背 · 周四腿 · 周五肩 · 周六臂（打球日可顺延）',
+    adaptation:{ name:'适应期', weeks:'第1-4周', note:'旧1RM的60-70%，每块肌群每周专注1次、练透', days:[
+      { id:'chest', letter:'胸', name:'周一 胸+三头', desc:'胸大肌+肱三头肌+肩前束', exercises:[
+        { id:'e1', name:'杠铃平板卧推', sets:4, reps:'6-8', type:'strength', weight:'60-65kg' },
+        { id:'e2', name:'上斜哑铃卧推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+        { id:'e3', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
+        { id:'e4', name:'绳索三头下压', sets:3, reps:'12-15', type:'hypertrophy', weight:'18-22kg' },
+        { id:'e5', name:'蝴蝶机夹胸', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+      ]},
+      { id:'back', letter:'背', name:'周二 背+二头', desc:'背阔肌+斜方+肱二头肌', exercises:[
+        { id:'e1', name:'引体向上', sets:4, reps:'5-7', type:'strength', weight:'自重' },
+        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'6-8', type:'strength', weight:'55-60kg' },
+        { id:'e3', name:'高位下拉', sets:3, reps:'10-12', type:'functional', weight:'50-55kg' },
+        { id:'e4', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'20-22kg' },
+        { id:'e5', name:'哑铃弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' }
+      ]},
+      { id:'legs', letter:'腿', name:'周四 腿', desc:'股四+腘绳+臀+小腿', exercises:[
+        { id:'e1', name:'杠铃背蹲/箱蹲', sets:4, reps:'6-8', type:'strength', weight:'80-90kg' },
+        { id:'e2', name:'罗马尼亚硬拉', sets:3, reps:'6-8', type:'strength', weight:'70-75kg' },
+        { id:'e3', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手12-15kg' },
+        { id:'e4', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'30-35kg' },
+        { id:'e5', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'28-32kg' },
+        { id:'e6', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'25-30kg' }
+      ]},
+      { id:'shoulder', letter:'肩', name:'周五 肩+核心', desc:'三角肌+核心稳定', exercises:[
+        { id:'e1', name:'杠铃实力推', sets:3, reps:'6-8', type:'strength', weight:'45-50kg' },
+        { id:'e2', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只18-20kg' },
+        { id:'e3', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'5-7.5kg' },
+        { id:'e4', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只7.5-10kg' },
+        { id:'e5', name:'悬垂举腿', sets:3, reps:'8', type:'hypertrophy', weight:'自重' },
+        { id:'e6', name:'负重死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'2-3kg' }
+      ]},
+      { id:'arms', letter:'臂', name:'周六 臂+腹', desc:'肱二头肌+肱三头肌+前臂+腹', exercises:[
+        { id:'e1', name:'杠铃弯举', sets:4, reps:'8-10', type:'hypertrophy', weight:'20-25kg' },
+        { id:'e2', name:'绳索三头下压', sets:4, reps:'10-12', type:'hypertrophy', weight:'18-22kg' },
+        { id:'e3', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'12.5-15kg' },
+        { id:'e4', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重' },
+        { id:'e5', name:'腕弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'10-12.5kg' },
+        { id:'e6', name:'卷腹', sets:3, reps:'15', type:'hypertrophy', weight:'自重' }
+      ]}
+    ]},
+    advanced:{ name:'进阶期', weeks:'第5周起', note:'力量主项70-80%旧1RM，每6周减载1周', days:[
+      { id:'chest', letter:'胸', name:'周一 胸+三头', desc:'胸大肌+肱三头肌+肩前束', exercises:[
+        { id:'e1', name:'杠铃平板卧推', sets:4, reps:'5-6', type:'strength', weight:'70-75kg' },
+        { id:'e2', name:'上斜杠铃卧推', sets:3, reps:'6-8', type:'strength', weight:'60-65kg' },
+        { id:'e3', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重+负重' },
+        { id:'e4', name:'绳索三头下压', sets:3, reps:'10-12', type:'hypertrophy', weight:'22-25kg' },
+        { id:'e5', name:'蝴蝶机夹胸', sets:3, reps:'12-15', type:'hypertrophy', weight:'30-35kg' }
+      ]},
+      { id:'back', letter:'背', name:'周二 背+二头', desc:'背阔肌+斜方+肱二头肌', exercises:[
+        { id:'e1', name:'引体向上', sets:4, reps:'6-8', type:'strength', weight:'自重+负重' },
+        { id:'e2', name:'俯身杠铃划船', sets:4, reps:'5-6', type:'strength', weight:'65-70kg' },
+        { id:'e3', name:'高位下拉', sets:3, reps:'8-10', type:'functional', weight:'55-60kg' },
+        { id:'e4', name:'单臂哑铃划船', sets:3, reps:'8-10/侧', type:'functional', weight:'25-28kg' },
+        { id:'e5', name:'哑铃弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'12.5-15kg' }
+      ]},
+      { id:'legs', letter:'腿', name:'周四 腿', desc:'股四+腘绳+臀+小腿', exercises:[
+        { id:'e1', name:'杠铃背蹲', sets:4, reps:'5-6', type:'strength', weight:'95-105kg' },
+        { id:'e2', name:'传统硬拉', sets:3, reps:'4-5', type:'strength', weight:'100-110kg' },
+        { id:'e3', name:'保加利亚分腿蹲', sets:3, reps:'8-10/侧', type:'functional', weight:'每手15-18kg' },
+        { id:'e4', name:'腿屈伸', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+        { id:'e5', name:'俯卧腿弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'35-40kg' },
+        { id:'e6', name:'站姿提踵', sets:3, reps:'12-15', type:'hypertrophy', weight:'35-40kg' }
+      ]},
+      { id:'shoulder', letter:'肩', name:'周五 肩+核心', desc:'三角肌+核心稳定', exercises:[
+        { id:'e1', name:'杠铃实力推', sets:4, reps:'5-6', type:'strength', weight:'55-60kg' },
+        { id:'e2', name:'哑铃实力推', sets:3, reps:'8-10', type:'strength', weight:'每只20-24kg' },
+        { id:'e3', name:'侧平举', sets:3, reps:'12-15', type:'hypertrophy', weight:'7.5-10kg' },
+        { id:'e4', name:'俯身哑铃飞鸟', sets:3, reps:'12-15', type:'hypertrophy', weight:'每只10-12.5kg' },
+        { id:'e5', name:'悬垂举腿', sets:3, reps:'10-12', type:'hypertrophy', weight:'自重' },
+        { id:'e6', name:'负重死虫', sets:3, reps:'12/侧', type:'hypertrophy', weight:'3-5kg' }
+      ]},
+      { id:'arms', letter:'臂', name:'周六 臂+腹', desc:'肱二头肌+肱三头肌+前臂+腹', exercises:[
+        { id:'e1', name:'杠铃弯举', sets:4, reps:'8-10', type:'hypertrophy', weight:'25-30kg' },
+        { id:'e2', name:'绳索三头下压', sets:4, reps:'10-12', type:'hypertrophy', weight:'22-25kg' },
+        { id:'e3', name:'锤式弯举', sets:3, reps:'10-12', type:'hypertrophy', weight:'15-17.5kg' },
+        { id:'e4', name:'双杠臂屈伸', sets:3, reps:'8-10', type:'functional', weight:'自重+负重' },
+        { id:'e5', name:'腕弯举', sets:3, reps:'12-15', type:'hypertrophy', weight:'12.5-15kg' },
+        { id:'e6', name:'悬垂举腿', sets:3, reps:'10-12', type:'hypertrophy', weight:'自重' }
+      ]}
+    ]}
   }
 };
 
